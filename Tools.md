@@ -3,7 +3,7 @@
 
 FontUtil will help for loading font as TrueTypeFond used by PDF-Flex
 
-exemple of font loading from a path (font within your ressources folder):
+exemple of font loading from a path (font within your /ressources folder):
 ````kotlin
 import com.stey.lib.pdfflex.library.utils.FontUtils
 
