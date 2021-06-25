@@ -1,0 +1,3 @@
+## PdfText
+## PdfImage
+## PdfShape
